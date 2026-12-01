@@ -322,7 +322,7 @@ Non-government open geodata with Swiss coverage. OSM-derived and other global pr
 
 ### Geodata tools and directories
 
-* [geospatial-data-catalogs](https://github.com/giswqs/geospatial-data-catalogs) ⭐ 675 | 🐛 0 | 🌐 Python | 📅 2026-11-30 — Community directory of geospatial datasets across cloud and catalog services. Check each dataset’s license and Swiss coverage.
+* [geospatial-data-catalogs](https://github.com/giswqs/geospatial-data-catalogs) ⭐ 675 | 🐛 0 | 🌐 Python | 📅 2026-12-01 — Community directory of geospatial datasets across cloud and catalog services. Check each dataset’s license and Swiss coverage.
 * [GeoHarvester](https://davidoesch.github.io/geoservice_harvester_poc/) — Community discovery portal for official Swiss geodata services. [Source code](https://github.com/davidoesch/geoservice_harvester_poc) ⭐ 7 | 🐛 17 | 🌐 Python | 📅 2026-11-29.
 * [Cadence Maps](https://github.com/FadilSmajilbasic/cadence-maps) ⭐ 0 | 🐛 0 | 🌐 TypeScript | 📅 2025-07-03 — MIT-licensed pipeline from an OST bachelor’s project that converts OpenStreetMap points of interest and administrative boundaries to GeoParquet for Switzerland, Germany, Austria and Liechtenstein.
 
@@ -367,7 +367,7 @@ Access structured, linked datasets; see service documentation for query endpoint
 
 ### Data preservation
 
-* [SIARD Suite](https://www.bar.admin.ch/en/siard-suite-en) — Swiss Federal Archives software for exporting relational databases to the open SIARD archive format and restoring them to a database. [CDDL-1.0 source code](https://github.com/sfa-siard-suite/siard-suite) ⭐ 24 | 🐛 56 | 🌐 Java | 📅 2026-11-30.
+* [SIARD Suite](https://www.bar.admin.ch/en/siard-suite-en) — Swiss Federal Archives software for exporting relational databases to the open SIARD archive format and restoring them to a database. [CDDL-1.0 source code](https://github.com/sfa-siard-suite/siard-suite) ⭐ 24 | 🐛 59 | 🌐 Java | 📅 2026-12-01.
 
 ### Source-code directories
 
@@ -428,7 +428,7 @@ Links lead to subscription pages.
 
 Reusable code and data from Swiss journalism. Linked articles have separate access conditions and rights for text and images.
 
-* [Neue Zürcher Zeitung Visuals Team](https://github.com/nzzdev/st-methods) ⭐ 56 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2026-11-30 — Methods and code accompanying NZZ Visuals journalism.
+* [Neue Zürcher Zeitung Visuals Team](https://github.com/nzzdev/st-methods) ⭐ 56 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2026-12-01 — Methods and code accompanying NZZ Visuals journalism.
 * [SRF Data](https://srfdata.github.io/) — Code and data accompanying SRF data journalism. [Published stories](https://www.srf.ch/news/srf-data).
 * [Tamedia Data Desk](https://github.com/tamedia-ddj) — Tamedia data-journalism repositories. [Interactive stories](https://interaktiv.tagesanzeiger.ch/).
 
@@ -490,4 +490,4 @@ This list is released under [CC0 1.0](LICENSE). Linked resources retain their ow
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
